@@ -3,7 +3,7 @@
  "package": "pybrsa",
  "version": "1.0.0",
  "title": "مكتبة pybrsa للغة APL",
- "description": "مكتبة pybrsa للغة APL. كلمات عربية للغة APL تلف حزمة pybrsa.",
+ "description": "جلب بيانات القطاع المصرفي التركي بأسماء عربية: الجداول والمجموعات والمدن.",
  "entry": "pybrsa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
